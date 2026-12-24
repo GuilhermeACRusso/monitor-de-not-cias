@@ -13,18 +13,18 @@ PES-594eee3aa8,pessoa,Venezuela Las,,,03/07/2026,03/07/2026,1
 PES-38ee8bbba7,pessoa,El Ministerio,,,03/07/2026,18/11/2026,4
 PES-5fdde72085,pessoa,Asuntos Exteriores,,,03/07/2026,14/07/2026,2
 PES-d80c8bf727,pessoa,Oriente Médio,,,03/07/2026,13/11/2026,51
-PES-8d156b37a6,pessoa,Estados Unidos,,,03/07/2026,23/12/2026,984
+PES-8d156b37a6,pessoa,Estados Unidos,,,03/07/2026,23/12/2026,985
 PES-9f564a8685,pessoa,Emmanuel Macron,,,03/07/2026,17/12/2026,30
 PES-a28f6e404e,pessoa,Irán El,,,03/07/2026,04/11/2026,5
 PES-0bd226f748,pessoa,Irán La,,,03/07/2026,03/07/2026,1
 PES-fd56c862bd,pessoa,Universidade Estadual,,,03/07/2026,02/09/2026,2
 PES-3002294391,pessoa,Keiko Fujimori,,,03/07/2026,12/11/2026,13
-PES-de3b79f4f0,pessoa,Luiz Inácio Lula,,,03/07/2026,23/12/2026,1337
+PES-de3b79f4f0,pessoa,Luiz Inácio Lula,,,03/07/2026,23/12/2026,1342
 PES-a82c10a4dd,pessoa,Roberto Sanchez,,,03/07/2026,28/07/2026,4
 PES-4d667614c4,pessoa,Perú Con,,,03/07/2026,03/07/2026,2
 PES-c8f2be1a3a,pessoa,Luiz In,,,03/07/2026,18/12/2026,22
 PES-4f9b54bf10,pessoa,Juizado Nacional Eleitoral,,,03/07/2026,03/07/2026,1
-EMP-733c5f78bc,empresa,Vivo/Telefônica,,,03/07/2026,08/12/2026,93
+EMP-733c5f78bc,empresa,Vivo/Telefônica,,,03/07/2026,23/12/2026,94
 PES-aa81818eb6,pessoa,Flávio Bolsonaro,,,03/07/2026,23/12/2026,1007
 PES-5851e83989,pessoa,Seminário Nacional,,,03/07/2026,03/07/2026,2
 PES-87ea5cb837,pessoa,Partido Liberal,,,03/07/2026,12/12/2026,47
@@ -36,10 +36,10 @@ PES-5cbe8b23c1,pessoa,New York,,,03/07/2026,18/12/2026,35
 PES-2c0e876995,pessoa,Hugh Grant,,,03/07/2026,03/07/2026,1
 PES-b6b6b37a62,pessoa,Madison Square Garden,,,03/07/2026,03/07/2026,1
 PES-e3eb0cd594,pessoa,Taylor Swift Each,,,03/07/2026,03/07/2026,1
-PES-0a01e2cd5e,pessoa,Jair Bolsonaro,,,03/07/2026,23/12/2026,311
-PES-a8cf9a4fba,pessoa,Distrito Federal,,,03/07/2026,23/12/2026,251
+PES-0a01e2cd5e,pessoa,Jair Bolsonaro,,,03/07/2026,23/12/2026,312
+PES-a8cf9a4fba,pessoa,Distrito Federal,,,03/07/2026,23/12/2026,253
 PES-4ad49c2cdb,pessoa,Receita Federal,,,03/07/2026,21/12/2026,30
-PES-3b3f11bfbc,pessoa,Caixa Econômica Federal,,,03/07/2026,18/12/2026,79
+PES-3b3f11bfbc,pessoa,Caixa Econômica Federal,,,03/07/2026,23/12/2026,80
 PES-114cca7a56,pessoa,Bolsonaro Defesa,,,03/07/2026,03/07/2026,1
 EMP-4ad49c2cdb,empresa,Receita Federal,,,03/07/2026,21/12/2026,26
 PES-a9bfb78629,pessoa,Fundo Eleitoral,,,03/07/2026,11/12/2026,3
@@ -119,7 +119,7 @@ PES-7bf05d987f,pessoa,Representante Comercial,,,06/07/2026,26/11/2026,17
 PES-dfc15bf144,pessoa,Comércio Internacional,,,06/07/2026,04/08/2026,2
 PES-9b236e0db6,pessoa,Boletim Focus,,,06/07/2026,09/11/2026,17
 PES-1e3e9d089e,pessoa,Arabia Saud,,,06/07/2026,20/07/2026,2
-PES-21d6fe0bb0,pessoa,Banco Central,,,06/07/2026,21/12/2026,121
+PES-21d6fe0bb0,pessoa,Banco Central,,,06/07/2026,23/12/2026,122
 PES-9540109a8d,pessoa,Jair Renan Bolsonaro,,,06/07/2026,10/07/2026,3
 PES-b3f88dc691,pessoa,Santa Catarina,,,06/07/2026,04/12/2026,44
 PES-62be47c2a5,pessoa,Balneário Camboriú Jair Renan Bolsonaro,,,06/07/2026,06/07/2026,1
@@ -145,7 +145,7 @@ PES-44596c2ef0,pessoa,President Sara Duterte,,,06/07/2026,17/12/2026,2
 PES-0b3931ef34,pessoa,President Zelensky,,,06/07/2026,22/12/2026,4
 PES-1db904197e,pessoa,Gulliver Cragg,,,06/07/2026,17/11/2026,10
 PES-ad21dfe35e,pessoa,Milton Leite,,,06/07/2026,07/12/2026,81
-PES-a4caf9c05c,pessoa,Ricardo Nunes,,,06/07/2026,23/12/2026,613
+PES-a4caf9c05c,pessoa,Ricardo Nunes,,,06/07/2026,23/12/2026,615
 PES-661cac0ab8,pessoa,Torre Eiffel,,,06/07/2026,05/11/2026,2
 PES-c6fa78a827,pessoa,Castelo Branco Um,,,06/07/2026,06/07/2026,1
 PES-a009da5c58,pessoa,Rodovia Castelo Branco,,,06/07/2026,21/12/2026,3
@@ -154,7 +154,7 @@ PES-8ac1ad1e4e,pessoa,Emergências Climáticas,,,06/07/2026,18/12/2026,16
 PES-cfd07074cc,pessoa,Miguel Gómez Martínez,,,06/07/2026,06/07/2026,3
 PES-7bd90ac1c4,pessoa,Gustavo Petro,,,06/07/2026,17/11/2026,16
 PES-46c6ce647a,pessoa,Raphael Claus,,,06/07/2026,06/07/2026,3
-PES-dd04dfcbd7,pessoa,Donald Trump,,,06/07/2026,23/12/2026,608
+PES-dd04dfcbd7,pessoa,Donald Trump,,,06/07/2026,23/12/2026,609
 PES-28c7c0892b,pessoa,Casa Branca,,,06/07/2026,17/12/2026,61
 PES-bac78c785a,pessoa,Falorin Balogun,,,06/07/2026,06/07/2026,1
 PES-0b60f74121,pessoa,Bolsonaro Oito,,,06/07/2026,06/07/2026,1
@@ -179,8 +179,8 @@ PES-3658a224d6,pessoa,Presidência Flávio Bolsonaro,,,06/07/2026,22/12/2026,106
 PES-b957e1720a,pessoa,Fernanda Bolsonaro,,,06/07/2026,03/11/2026,7
 PES-dbb4814461,pessoa,Paulo Gonet,,,06/07/2026,16/12/2026,32
 PES-46142d9855,pessoa,Casa Branca Após,,,06/07/2026,06/07/2026,2
-PES-660ab22952,pessoa,Fabio Luis Lula,,,06/07/2026,09/12/2026,43
-PES-51c9d967ab,pessoa,Instituto Nacional,,,06/07/2026,23/12/2026,66
+PES-660ab22952,pessoa,Fabio Luis Lula,,,06/07/2026,23/12/2026,44
+PES-51c9d967ab,pessoa,Instituto Nacional,,,06/07/2026,23/12/2026,68
 PES-d0edb43f9b,pessoa,Seguro Social,,,06/07/2026,21/12/2026,30
 PES-726801b107,pessoa,Partido Democrata,,,06/07/2026,24/11/2026,23
 PES-3d75c2c3f0,pessoa,Tesouro Os,,,06/07/2026,06/07/2026,1
@@ -315,7 +315,7 @@ PES-49d29a4b96,pessoa,European Parliament,,,07/07/2026,16/10/2026,3
 PES-211cad02c8,pessoa,Catherine Norris,,,07/07/2026,07/07/2026,1
 PES-e9f27800eb,pessoa,Sharaa Several,,,07/07/2026,07/07/2026,1
 PES-8a56a35bd6,pessoa,Pix Pensão,,,07/07/2026,07/07/2026,1
-PES-7c43c6749a,pessoa,Senado Federal,,,07/07/2026,21/12/2026,85
+PES-7c43c6749a,pessoa,Senado Federal,,,07/07/2026,23/12/2026,86
 PES-2d21b0debb,pessoa,Groenlândia Um,,,07/07/2026,07/07/2026,1
 PES-bbb11ddb5c,pessoa,Pedro Sánchez,,,07/07/2026,01/12/2026,24
 PES-03e8ded4e8,pessoa,Alianza Atlántica,,,07/07/2026,07/07/2026,1
@@ -382,7 +382,7 @@ PES-5b67d9d4b3,pessoa,Nikolas Ferreira,,,08/07/2026,17/12/2026,36
 PES-8d40d8d1f5,pessoa,Jair Bolsonaro Dark Horse,,,08/07/2026,08/07/2026,1
 PES-68f94babed,pessoa,Obra Estrangeira,,,08/07/2026,08/07/2026,1
 PES-87de8a2a69,pessoa,Europa Filmes,,,08/07/2026,08/07/2026,1
-PES-7c6f506150,pessoa,Agência Nacional,,,08/07/2026,17/12/2026,61
+PES-7c6f506150,pessoa,Agência Nacional,,,08/07/2026,23/12/2026,62
 PES-3968d2a518,pessoa,Iran The,,,08/07/2026,22/12/2026,6
 PES-400f4336a5,pessoa,International Editor Jeremy Bowen,,,08/07/2026,08/07/2026,1
 PES-f361f827e3,pessoa,United Airlines,,,08/07/2026,08/07/2026,1
@@ -426,9 +426,9 @@ PES-0cacc2572c,pessoa,Inteligência Artificial,,,08/07/2026,21/12/2026,24
 PES-dc2fd6edcf,pessoa,Que Buenos Aires,,,08/07/2026,08/07/2026,1
 PES-81d1e36162,pessoa,Financial Times,,,08/07/2026,13/11/2026,5
 PES-6d5b825bb0,pessoa,Procuradoria Regional Eleitoral,,,08/07/2026,08/12/2026,9
-PES-8d24502a1a,pessoa,Camilo Santana,,,08/07/2026,23/12/2026,37
+PES-8d24502a1a,pessoa,Camilo Santana,,,08/07/2026,23/12/2026,38
 PES-62251b5a3c,pessoa,Teresa Leitão,,,08/07/2026,03/11/2026,3
-PES-a05950dc9d,pessoa,Davi Alcolumbre,,,08/07/2026,12/12/2026,123
+PES-a05950dc9d,pessoa,Davi Alcolumbre,,,08/07/2026,23/12/2026,124
 PES-0982907324,pessoa,Sidônio Palmeira,,,08/07/2026,02/10/2026,2
 PES-128d7a1ddf,pessoa,Senado Marina Silva,,,08/07/2026,16/09/2026,3
 PES-95128202e4,pessoa,Ribeirão Preto,,,08/07/2026,16/12/2026,20
@@ -440,9 +440,9 @@ PES-99dd42a9d5,pessoa,Ribeirão Preto Primeiro,,,08/07/2026,08/07/2026,1
 PES-43801d33c5,pessoa,Rogério Marinho,,,08/07/2026,19/11/2026,33
 PES-a375169717,pessoa,Sergey Vladimirovich Cherkasov,,,08/07/2026,08/07/2026,1
 PES-f1ef4fb3f7,pessoa,Sergei Vladimirovitch Tcherkasov,,,08/07/2026,08/07/2026,1
-PES-2c4e94605f,pessoa,Diário Oficial,,,08/07/2026,23/12/2026,50
+PES-2c4e94605f,pessoa,Diário Oficial,,,08/07/2026,23/12/2026,51
 PES-38daf10278,pessoa,Maestro Arms Company,,,08/07/2026,08/07/2026,1
-PES-8a1a8a7eb5,pessoa,Rio Grande,,,08/07/2026,17/12/2026,106
+PES-8a1a8a7eb5,pessoa,Rio Grande,,,08/07/2026,23/12/2026,107
 PES-8880d2d528,pessoa,Fundo Monetário Internacional,,,08/07/2026,24/11/2026,6
 PES-56b42a7d03,pessoa,Kristalina Georgieva,,,08/07/2026,08/07/2026,1
 PES-4b4b4bdd5a,pessoa,Ibaneis Rocha,,,08/07/2026,15/12/2026,8
@@ -492,13 +492,13 @@ PES-7c3eb42b21,pessoa,New York Times,,,09/07/2026,12/11/2026,7
 PES-58e98cddb3,pessoa,New York Daily News,,,09/07/2026,09/07/2026,2
 PES-8c61d2067d,pessoa,Missão Renan Santos,,,09/07/2026,09/07/2026,2
 PES-9e9175cbf7,pessoa,Trabalhadores Rurais Sem Terra,,,09/07/2026,02/12/2026,17
-PES-1b7b750dd3,pessoa,América Latina,,,09/07/2026,05/12/2026,93
+PES-1b7b750dd3,pessoa,América Latina,,,09/07/2026,23/12/2026,94
 PES-58f8e2ed32,pessoa,Thiago Miranda,,,09/07/2026,09/07/2026,2
-PES-433a39de3c,pessoa,Daniel Vorcaro,,,09/07/2026,22/12/2026,248
+PES-433a39de3c,pessoa,Daniel Vorcaro,,,09/07/2026,23/12/2026,249
 PES-64a9d62183,pessoa,União Progressista,,,09/07/2026,17/08/2026,3
 PES-4ac09458fb,pessoa,Jamieson Greer,,,09/07/2026,30/09/2026,6
 PES-6151c14097,pessoa,Dario Durigan,,,09/07/2026,17/12/2026,72
-PES-f97f9e64b3,pessoa,Celina Leão,,,09/07/2026,16/12/2026,37
+PES-f97f9e64b3,pessoa,Celina Leão,,,09/07/2026,23/12/2026,38
 PES-3db96a9255,pessoa,Lei Distrital,,,09/07/2026,09/07/2026,1
 PES-33807808a6,pessoa,Iran Iranian,,,09/07/2026,09/07/2026,1
 PES-13fc409182,pessoa,Gaza World Cup,,,09/07/2026,09/07/2026,1
@@ -587,7 +587,7 @@ PES-e357a1693e,pessoa,Sóstenes Cavalcante,,,10/07/2026,01/12/2026,7
 PES-c195b66e3e,pessoa,Luiz Carlos Motta,,,10/07/2026,10/07/2026,2
 PES-43056d087f,pessoa,Capitão Alden,,,10/07/2026,10/07/2026,2
 PES-b6c15e747a,pessoa,Costa Neto,,,10/07/2026,19/11/2026,8
-PES-c59e51df66,pessoa,Banco Master,,,10/07/2026,22/12/2026,236
+PES-c59e51df66,pessoa,Banco Master,,,10/07/2026,23/12/2026,237
 PES-68028c12ea,pessoa,Ciro Gomes,,,10/07/2026,05/12/2026,22
 PES-944679a1a4,pessoa,Elayne Christina,,,10/07/2026,10/07/2026,1
 PES-2743561ed6,pessoa,Patrus Ananias,,,10/07/2026,01/10/2026,17
@@ -715,7 +715,7 @@ PES-901eba3182,pessoa,Milky Way,,,13/07/2026,13/07/2026,1
 PES-06c33f5b1b,pessoa,Haia Secretário,,,13/07/2026,13/07/2026,1
 PES-5fdc5e958a,pessoa,Marco Rubio,,,13/07/2026,03/12/2026,48
 PES-a6616a8c5b,pessoa,Avenida Sapopemba,,,13/07/2026,14/07/2026,2
-PES-356e6769ea,pessoa,Defesa Civil,,,13/07/2026,23/12/2026,67
+PES-356e6769ea,pessoa,Defesa Civil,,,13/07/2026,23/12/2026,69
 EMP-30e60bd401,empresa,Sabesp,,,13/07/2026,23/12/2026,25
 PES-d9434fb185,pessoa,Presidência Social,,,13/07/2026,13/07/2026,1
 PES-e379637868,pessoa,Flávio Bolsonaro Renan Santos,,,13/07/2026,14/07/2026,2
@@ -791,7 +791,7 @@ PES-f28e4610db,pessoa,Jardim São Francisco,,,14/07/2026,14/07/2026,2
 PES-46074fb8be,pessoa,Marcella Caliani,,,14/07/2026,14/07/2026,1
 PES-dbec8df7d6,pessoa,Vara Criminal,,,14/07/2026,03/11/2026,4
 PES-2dac0053ba,pessoa,Maria Eduarda Rodrigues,,,14/07/2026,14/07/2026,1
-PES-f649b4e0d4,pessoa,Cid Gomes,,,14/07/2026,14/07/2026,2
+PES-f649b4e0d4,pessoa,Cid Gomes,,,14/07/2026,23/12/2026,3
 PES-abb981b242,pessoa,Júnior Mano,,,14/07/2026,14/07/2026,1
 PES-3a522e2346,pessoa,Paulo Roberto,,,14/07/2026,06/10/2026,6
 PES-9e6d48bd09,pessoa,Semana Nacional,,,14/07/2026,22/09/2026,9
@@ -999,7 +999,7 @@ PES-a3197baa0e,pessoa,Aline Aguiar,,,17/07/2026,17/07/2026,1
 PES-e65990a94f,pessoa,Jornal Nacional,,,17/07/2026,23/10/2026,25
 PES-95b3058d6b,pessoa,Minas Gerais Nesta,,,17/07/2026,17/07/2026,1
 PES-8c4e68d548,pessoa,Jilmar Tatto,,,17/07/2026,17/07/2026,1
-PES-18e891ff94,pessoa,Desenvolvimento Social,,,17/07/2026,23/12/2026,4
+PES-18e891ff94,pessoa,Desenvolvimento Social,,,17/07/2026,23/12/2026,5
 PES-4e37f0e32a,pessoa,Joaquim Barbosa,,,17/07/2026,27/07/2026,3
 PES-7f7ca38c36,pessoa,Democracia Cristã,,,17/07/2026,16/09/2026,7
 PES-c19614e90d,pessoa,João Caldas,,,17/07/2026,17/07/2026,2
@@ -1230,7 +1230,7 @@ PES-615d00376f,pessoa,Ferrovia Centro,,,21/07/2026,21/07/2026,1
 PES-a7e526da82,pessoa,Diogo Nascimento,,,21/07/2026,21/07/2026,1
 PES-e8561aae7b,pessoa,Meire Bonfim,,,21/07/2026,21/07/2026,1
 PES-5f45911d4e,pessoa,Silva Poza,,,21/07/2026,21/07/2026,1
-PES-be133b2545,pessoa,Departamento Estadual,,,21/07/2026,23/12/2026,8
+PES-be133b2545,pessoa,Departamento Estadual,,,21/07/2026,23/12/2026,9
 PES-029ef16590,pessoa,São Bernardo Homem,,,21/07/2026,21/07/2026,1
 PES-650c05e48f,pessoa,Guarulhos Jennifer Ferreira,,,21/07/2026,21/10/2026,3
 PES-07dc7d36be,pessoa,Lucas Sanches,,,21/07/2026,23/12/2026,14
@@ -1324,7 +1324,7 @@ PES-b42fe8c1c9,pessoa,Jorge Rodr,,,22/07/2026,22/07/2026,1
 PES-ceff5f83d6,pessoa,Ciro Nogueira,,,22/07/2026,07/12/2026,7
 PES-1053d4a1e6,pessoa,Novo Selo,,,22/07/2026,22/07/2026,1
 PES-5808df7980,pessoa,José Aníbal,,,22/07/2026,22/07/2026,1
-PES-f04e15cd02,pessoa,Loteria Federal,,,22/07/2026,09/12/2026,17
+PES-f04e15cd02,pessoa,Loteria Federal,,,22/07/2026,23/12/2026,18
 PES-e8908a1a14,pessoa,Economista Paulo Faria,,,22/07/2026,23/07/2026,2
 PES-f11fdf8329,pessoa,Allyson Bezerra,,,22/07/2026,22/10/2026,8
 PES-a1b7a8223c,pessoa,Saudi Arabia The United States,,,22/07/2026,18/09/2026,2
@@ -1375,7 +1375,7 @@ PES-fb710c76cc,pessoa,Ministérios Públicos,,,23/07/2026,23/07/2026,3
 PES-939d3bd415,pessoa,Miss Tattoo Autoridades,,,23/07/2026,23/07/2026,1
 PES-c97d8f690c,pessoa,Ulissias Marcelli,,,23/07/2026,23/07/2026,1
 PES-6aa68debee,pessoa,Marcos Pereira,,,23/07/2026,22/12/2026,22
-PES-841191e2ac,pessoa,Mato Grosso,,,23/07/2026,22/12/2026,34
+PES-841191e2ac,pessoa,Mato Grosso,,,23/07/2026,23/12/2026,35
 PES-fe40fc6b80,pessoa,Rodrigo Pimentel,,,23/07/2026,23/07/2026,1
 PES-7fdb14294b,pessoa,Bope Para,,,23/07/2026,23/07/2026,1
 PES-5b529f1d0f,pessoa,Bope Rodrigo Pimentel,,,23/07/2026,23/07/2026,1
@@ -1393,7 +1393,7 @@ PES-94c63adf24,pessoa,Expresso Aeroporto,,,23/07/2026,05/08/2026,4
 PES-ec27bd56a2,pessoa,Tarcísio Moradores,,,23/07/2026,24/07/2026,3
 PES-9b9940352c,pessoa,Guarulhos Já,,,23/07/2026,24/07/2026,2
 PES-68a4c6081f,pessoa,Rui Costa,,,23/07/2026,23/12/2026,11
-PES-b7597541d4,pessoa,Casa Civil,,,23/07/2026,23/12/2026,26
+PES-b7597541d4,pessoa,Casa Civil,,,23/07/2026,23/12/2026,27
 PES-1da367cd8f,pessoa,Bolsonaro Mais,,,23/07/2026,23/07/2026,2
 PES-cbdae3f74b,pessoa,Alex Manente Presidente,,,23/07/2026,23/07/2026,1
 PES-7f90e7679a,pessoa,Alex Manente,,,23/07/2026,28/09/2026,2
@@ -1553,7 +1553,7 @@ PES-338b304f98,pessoa,The Telegraph,,,27/07/2026,07/10/2026,2
 PES-9171330f54,pessoa,Yan Diomande,,,27/07/2026,07/08/2026,2
 PES-1a7035cd8b,pessoa,Paris St,,,27/07/2026,27/07/2026,1
 PES-3f3d25f552,pessoa,Barros Ex,,,27/07/2026,27/07/2026,1
-PES-6bc7eddcb7,pessoa,Política Econômica,,,27/07/2026,23/12/2026,7
+PES-6bc7eddcb7,pessoa,Política Econômica,,,27/07/2026,23/12/2026,8
 PES-43ab0196e0,pessoa,José Roberto,,,27/07/2026,27/07/2026,1
 PES-c2871863f8,pessoa,Barros Na,,,27/07/2026,27/07/2026,1
 PES-fe4694e772,pessoa,Reforma Tributária,,,27/07/2026,07/10/2026,3
@@ -1785,7 +1785,7 @@ PES-e5f7464ff3,pessoa,Universidade Guarulhos,,,29/07/2026,22/12/2026,25
 PES-6f7fd48407,pessoa,Trivia Trens Falhas,,,29/07/2026,29/07/2026,1
 PES-18e9fefcbd,pessoa,El Ninõ,,,29/07/2026,03/09/2026,5
 PES-dd0f4dcedf,pessoa,Se El,,,29/07/2026,29/07/2026,1
-PES-e00bd55c73,pessoa,Miriam Belchior,,,29/07/2026,06/11/2026,3
+PES-e00bd55c73,pessoa,Miriam Belchior,,,29/07/2026,23/12/2026,4
 PES-91e79a2e42,pessoa,Gustavo Schroden,,,29/07/2026,29/07/2026,1
 PES-5908c5983c,pessoa,Mateus Simões,,,29/07/2026,23/09/2026,7
 PES-d1affb7dcb,pessoa,Mourinho Depois,,,29/07/2026,29/07/2026,1
@@ -2181,7 +2181,7 @@ PES-d815045e25,pessoa,Zoe Pina,,,04/08/2026,04/08/2026,1
 PES-284f905398,pessoa,Unidade Básica,,,04/08/2026,08/10/2026,5
 PES-7a81b274ab,pessoa,Parque Maria Domitila,,,04/08/2026,04/08/2026,1
 PES-a11aa587cd,pessoa,Thiago Brito,,,04/08/2026,04/08/2026,1
-PES-57ec34edac,pessoa,Willer Tomaz,,,04/08/2026,23/12/2026,37
+PES-57ec34edac,pessoa,Willer Tomaz,,,04/08/2026,23/12/2026,38
 PES-bdbe876bdd,pessoa,Weverton Rocha,,,04/08/2026,21/09/2026,6
 PES-00cd4f8559,pessoa,Francisco Fonseca,,,04/08/2026,15/10/2026,3
 PES-9687548221,pessoa,Masoud Pezeshkian,,,04/08/2026,13/11/2026,7
@@ -2289,7 +2289,7 @@ PES-ac3ec51e5f,pessoa,Charlotte Hughes,,,05/08/2026,05/08/2026,1
 PES-1a5af35a96,pessoa,Black Sea,,,05/08/2026,19/11/2026,5
 PES-9cd515b26f,pessoa,July Monsoon,,,05/08/2026,05/08/2026,1
 PES-d3dda9c561,pessoa,Le Clos,,,05/08/2026,05/08/2026,1
-PES-e0738a04c6,pessoa,Ukrainian President Volodymyr Zelenskyy,,,05/08/2026,02/11/2026,2
+PES-e0738a04c6,pessoa,Ukrainian President Volodymyr Zelenskyy,,,05/08/2026,23/12/2026,3
 PES-6791ed6788,pessoa,Commonwealth Games,,,05/08/2026,05/08/2026,1
 PES-6a4412093a,pessoa,North Korea South Korea,,,05/08/2026,05/08/2026,1
 PES-1e0a5762bf,pessoa,Unification Ministry,,,05/08/2026,05/08/2026,1
@@ -2992,7 +2992,7 @@ PES-bc2521d800,pessoa,José Dirceu,,,17/08/2026,05/11/2026,3
 PES-68f86259df,pessoa,Casa Civil José Dirceu,,,17/08/2026,17/08/2026,1
 PES-923cd6dccc,pessoa,Ana Estela Haddad,,,17/08/2026,17/08/2026,3
 PES-8dcfca903e,pessoa,Saúde Digital,,,17/08/2026,19/08/2026,3
-PES-1a0ca658bf,pessoa,Marco Aurélio,,,17/08/2026,15/12/2026,12
+PES-1a0ca658bf,pessoa,Marco Aurélio,,,17/08/2026,23/12/2026,13
 PES-2a93068081,pessoa,Kim Jong Un,,,17/08/2026,02/12/2026,19
 PES-fa5ad78204,pessoa,The Ebola,,,17/08/2026,21/08/2026,2
 PES-462a809d91,pessoa,Democratic Republic,,,17/08/2026,25/11/2026,7
@@ -3736,7 +3736,7 @@ PES-91fc1b26ca,pessoa,Antônio Veronese,,,28/08/2026,28/08/2026,1
 PES-1846908d04,pessoa,Tenda Verde,,,28/08/2026,18/12/2026,3
 PES-269a53cea7,pessoa,Grupo Sutil Ato,,,28/08/2026,28/08/2026,2
 PES-465fe02aef,pessoa,Teatro Sesc Paulo Gracindo,,,28/08/2026,28/08/2026,2
-PES-5f673fcfd8,pessoa,Câmara Legislativa,,,28/08/2026,18/12/2026,23
+PES-5f673fcfd8,pessoa,Câmara Legislativa,,,28/08/2026,23/12/2026,24
 PES-fdd650b868,pessoa,Roberta Baggio,,,28/08/2026,28/08/2026,2
 PES-7ccbe9ac13,pessoa,Minas Gerais Presidente,,,28/08/2026,28/08/2026,2
 PES-9def334b19,pessoa,Nova Castilho,,,28/08/2026,28/08/2026,1
@@ -3846,7 +3846,7 @@ PES-ba8fe8c72e,pessoa,Lucas Bove,,,31/08/2026,17/12/2026,6
 PES-56ab16ee8e,pessoa,Uendel Domingues Ugatti,,,31/08/2026,31/08/2026,2
 PES-9c68fd3de0,pessoa,Ronnie Herbert Barros Soares,,,31/08/2026,29/09/2026,3
 PES-6d6bf4fcd9,pessoa,No Estado,,,31/08/2026,31/08/2026,1
-PES-e8694b3a23,pessoa,Samuel Pessôa,,,31/08/2026,23/12/2026,10
+PES-e8694b3a23,pessoa,Samuel Pessôa,,,31/08/2026,23/12/2026,12
 PES-09ee5ba28e,pessoa,Nota Técnica,,,31/08/2026,31/08/2026,1
 PES-674e3228b6,pessoa,To Note,,,31/08/2026,31/08/2026,1
 PES-42fd542c03,pessoa,Lula Decisão,,,31/08/2026,31/08/2026,1
@@ -4290,7 +4290,7 @@ PES-2db06a5cc7,pessoa,Cruz Morata,,,08/09/2026,08/09/2026,1
 PES-42250749ac,pessoa,Polícia Militar Vinícius Costa Silva,,,08/09/2026,08/09/2026,1
 PES-c67939e5e9,pessoa,Escola Padre Antônio Velasco Aragon,,,08/09/2026,08/09/2026,1
 PES-e384e701d0,pessoa,Escola Estadual Padre Antônio Velasco,,,08/09/2026,08/09/2026,1
-PES-fafe27930a,pessoa,Wellington César Lima,,,08/09/2026,21/09/2026,4
+PES-fafe27930a,pessoa,Wellington César Lima,,,08/09/2026,23/12/2026,5
 PES-3c1d3056f1,pessoa,Federal Doralúcia,,,08/09/2026,08/09/2026,1
 PES-9d88a69103,pessoa,Neves Santos,,,08/09/2026,08/09/2026,1
 PES-55ef84fafa,pessoa,Cisjordânia Os,,,08/09/2026,08/09/2026,1
@@ -5216,7 +5216,7 @@ PES-f39ec55f8d,pessoa,Swedenberger Barbosa,,,24/09/2026,24/09/2026,1
 PES-32783ba2b1,pessoa,Banco Central Europeu,,,24/09/2026,29/10/2026,2
 PES-d693ef5e1c,pessoa,Target Instant Payment Settlement,,,24/09/2026,24/09/2026,1
 PES-529184e789,pessoa,Filipe Barros,,,24/09/2026,24/09/2026,1
-PES-d368af7642,pessoa,Gleisi Hoffmann,,,24/09/2026,24/09/2026,1
+PES-d368af7642,pessoa,Gleisi Hoffmann,,,24/09/2026,23/12/2026,3
 PES-890c26d11d,pessoa,Senado Gleisi Hoffmann,,,24/09/2026,24/09/2026,1
 PES-09988c4f87,pessoa,Nobel Laureate Maria Ressa,,,24/09/2026,24/09/2026,1
 PES-87024735f2,pessoa,José Arruda,,,24/09/2026,24/09/2026,1
@@ -6138,7 +6138,7 @@ PES-34eeaeb6c7,pessoa,Diretório Central,,,09/10/2026,13/10/2026,2
 PES-f1f9a339ea,pessoa,International Criminal Court The,,,09/10/2026,09/10/2026,1
 PES-07b0fb10fe,pessoa,Edna Tralli,,,09/10/2026,09/10/2026,1
 PES-ffd7582ece,pessoa,Célio Ferreira Nascimento,,,09/10/2026,09/10/2026,1
-PES-65bcf277c6,pessoa,Economia Criativa,,,09/10/2026,04/12/2026,6
+PES-65bcf277c6,pessoa,Economia Criativa,,,09/10/2026,23/12/2026,7
 PES-869bcbe9d9,pessoa,Circuito Rede Viva,,,09/10/2026,09/10/2026,1
 PES-603fce2397,pessoa,Grupo Lide,,,09/10/2026,09/10/2026,3
 PES-fc8702d8a6,pessoa,João Doria,,,09/10/2026,23/10/2026,5
@@ -8150,7 +8150,7 @@ PES-2c1e349f6c,pessoa,Diana Tatit,,,13/11/2026,14/11/2026,2
 PES-f2730cc432,pessoa,Teatro Bradesco,,,13/11/2026,14/11/2026,2
 PES-bfd7b3c847,pessoa,Viviane Mosé,,,13/11/2026,14/11/2026,2
 PES-ad16aed2aa,pessoa,Um Sim,,,13/11/2026,14/11/2026,2
-PES-463ace08bf,pessoa,Por Agência,,,13/11/2026,23/12/2026,10
+PES-463ace08bf,pessoa,Por Agência,,,13/11/2026,23/12/2026,11
 PES-08519aee20,pessoa,Dino Advocacia,,,13/11/2026,13/11/2026,1
 PES-9d945f0f03,pessoa,The Peruvian,,,13/11/2026,14/11/2026,3
 PES-d54f0cf650,pessoa,Rene Haas,,,13/11/2026,14/11/2026,3
@@ -8393,8 +8393,8 @@ PES-e05252c855,pessoa,Vander Gaeta,,,19/11/2026,19/11/2026,1
 PES-d4d004d0a6,pessoa,Camila Jeronymo,,,19/11/2026,19/11/2026,1
 PES-2e770288ef,pessoa,Terra Indígena Kapôt Nhinore,,,19/11/2026,19/11/2026,2
 PES-f9a95343a6,pessoa,Eloy Terena,,,19/11/2026,19/11/2026,2
-PES-d8feaddb0c,pessoa,Assistência Social,,,19/11/2026,23/12/2026,3
-PES-c4286d423e,pessoa,Wellington Dias,,,19/11/2026,19/11/2026,1
+PES-d8feaddb0c,pessoa,Assistência Social,,,19/11/2026,23/12/2026,4
+PES-c4286d423e,pessoa,Wellington Dias,,,19/11/2026,23/12/2026,2
 PES-fa83f82ce0,pessoa,Sérgio Goldstein,,,19/11/2026,19/11/2026,1
 PES-1b52cc29f0,pessoa,Sigma Lithium,,,19/11/2026,19/11/2026,1
 PES-9f5179cb75,pessoa,Pesquisa Judiciária,,,19/11/2026,19/11/2026,1
@@ -8565,7 +8565,7 @@ PES-bbc37a697f,pessoa,Interdisciplinary Science Rankings,,,24/11/2026,24/11/2026
 PES-7819a029d1,pessoa,La Cámara,,,24/11/2026,21/12/2026,2
 PES-28a1f0dcea,pessoa,Senado La Cámara,,,24/11/2026,24/11/2026,1
 PES-1d1d6d273b,pessoa,Meta Department,,,24/11/2026,24/11/2026,1
-PES-c5e8eab400,pessoa,Luiz Carlos Trabuco,,,24/11/2026,23/12/2026,49
+PES-c5e8eab400,pessoa,Luiz Carlos Trabuco,,,24/11/2026,23/12/2026,51
 PES-26fc19e9ba,pessoa,Jorge Gerdau Johannpeter,,,24/11/2026,24/11/2026,1
 PES-2c0c8e1bde,pessoa,Nvidia Parlamentares,,,24/11/2026,24/11/2026,1
 PES-982ae772b6,pessoa,Pena Justa,,,24/11/2026,24/11/2026,1
@@ -8982,8 +8982,8 @@ PES-738345ce90,pessoa,Bani Suheila,,,03/12/2026,03/12/2026,2
 PES-9b2b957469,pessoa,Companhia Ser Educacional,,,03/12/2026,03/12/2026,1
 PES-0bc3be5755,pessoa,Políticas Penais,,,03/12/2026,03/12/2026,3
 PES-850c8ea04f,pessoa,Isnaldo Bulhões,,,03/12/2026,22/12/2026,6
-PES-8132b79373,pessoa,Paulo Guedes,,,03/12/2026,23/12/2026,3
-PES-af601fb1a2,pessoa,Economia Paulo Guedes,,,03/12/2026,23/12/2026,3
+PES-8132b79373,pessoa,Paulo Guedes,,,03/12/2026,23/12/2026,4
+PES-af601fb1a2,pessoa,Economia Paulo Guedes,,,03/12/2026,23/12/2026,4
 PES-7fd9510668,pessoa,Trabuco Marcelo Kayath,,,03/12/2026,03/12/2026,1
 PES-deeeaa9f72,pessoa,Senate Banking Committee,,,03/12/2026,17/12/2026,2
 PES-46e2805f32,pessoa,Capitol Hill Thursday,,,03/12/2026,03/12/2026,3
@@ -9071,7 +9071,7 @@ PES-ed6d7212c8,pessoa,Algeria The,,,04/12/2026,04/12/2026,2
 PES-ccf8b58688,pessoa,Damascus The,,,04/12/2026,04/12/2026,1
 PES-db3e38648c,pessoa,Pengo Bossio Wangi,,,04/12/2026,04/12/2026,1
 PES-f6dcde4080,pessoa,Spcine Dezoito,,,04/12/2026,04/12/2026,2
-PES-25ac43cab7,pessoa,Totó Parente,,,04/12/2026,23/12/2026,4
+PES-25ac43cab7,pessoa,Totó Parente,,,04/12/2026,23/12/2026,5
 PES-25a9508a1a,pessoa,Rodrigo Chagas,,,04/12/2026,04/12/2026,1
 PES-4a3404e09e,pessoa,Andrei Zviagintsev,,,04/12/2026,04/12/2026,1
 PES-c32c627d5e,pessoa,Em Montevidéu,,,04/12/2026,05/12/2026,3
@@ -9784,8 +9784,8 @@ PES-cfa2e16db3,pessoa,Eisenkot Quatro,,,22/12/2026,23/12/2026,2
 PES-049a7e9be3,pessoa,Benyamin Netanyahu,,,22/12/2026,23/12/2026,2
 PES-be6a7e30c2,pessoa,Elbit Systems,,,22/12/2026,23/12/2026,2
 PES-63cb695ce5,pessoa,Davi Alcolumbre Quatro,,,22/12/2026,22/12/2026,1
-PES-486241a6cd,pessoa,George Santoro,,,22/12/2026,23/12/2026,3
-PES-5cdf350f01,pessoa,Felipe Salto,,,22/12/2026,23/12/2026,6
+PES-486241a6cd,pessoa,George Santoro,,,22/12/2026,23/12/2026,4
+PES-5cdf350f01,pessoa,Felipe Salto,,,22/12/2026,23/12/2026,7
 PES-8360c300bc,pessoa,Planalto Flávio Bolsonaro,,,22/12/2026,22/12/2026,1
 PES-3f252b2ffd,pessoa,Trump Israeli Prime Minister Gadi,,,22/12/2026,22/12/2026,1
 PES-1a8c5824ec,pessoa,Jarrod Agen,,,22/12/2026,23/12/2026,2
@@ -9813,7 +9813,7 @@ PES-08a9b8c574,pessoa,Diadema Maconha,,,23/12/2026,23/12/2026,1
 PES-66c273eb88,pessoa,Jardim Santa Edwiges Agentes,,,23/12/2026,23/12/2026,1
 PES-0b2fec1b17,pessoa,Jeep Compass,,,23/12/2026,23/12/2026,1
 PES-463128691e,pessoa,Jardim Santa Edwiges,,,23/12/2026,23/12/2026,1
-PES-03432fc3dc,pessoa,Laura Carvalho,,,23/12/2026,23/12/2026,3
+PES-03432fc3dc,pessoa,Laura Carvalho,,,23/12/2026,23/12/2026,4
 PES-140e628028,pessoa,Ante Impetum,,,23/12/2026,23/12/2026,2
 PES-4024f5a9d5,pessoa,Lula George Santoro,,,23/12/2026,23/12/2026,1
 PES-51f2214e07,pessoa,Boas Festas,,,23/12/2026,23/12/2026,1
@@ -9822,8 +9822,8 @@ PES-37d42b7745,pessoa,Molly Picklum,,,23/12/2026,23/12/2026,1
 PES-cedaff6041,pessoa,Queensland Origin,,,23/12/2026,23/12/2026,1
 PES-8f9bb9271e,pessoa,Dolphins Queensland State,,,23/12/2026,23/12/2026,1
 PES-a4d4b826bf,pessoa,Tom Gilbert,,,23/12/2026,23/12/2026,1
-PES-844d3b486d,pessoa,Clint Eastwood,,,23/12/2026,23/12/2026,2
-PES-e0a482e5f4,pessoa,Arnold Schwarzenegger,,,23/12/2026,23/12/2026,2
+PES-844d3b486d,pessoa,Clint Eastwood,,,23/12/2026,23/12/2026,3
+PES-e0a482e5f4,pessoa,Arnold Schwarzenegger,,,23/12/2026,23/12/2026,3
 PES-0568ee1b44,pessoa,From Hollywood,,,23/12/2026,23/12/2026,1
 PES-5d9a105466,pessoa,Republican National Convention,,,23/12/2026,23/12/2026,1
 PES-1038113809,pessoa,Mitt Romney,,,23/12/2026,23/12/2026,1
@@ -9833,11 +9833,11 @@ PES-2493169810,pessoa,American Red Cross,,,23/12/2026,23/12/2026,1
 PES-caece75224,pessoa,Daniel Bush,,,23/12/2026,23/12/2026,1
 PES-95d90e079c,pessoa,Beirut Hezbollah,,,23/12/2026,23/12/2026,1
 PES-3df0ce3737,pessoa,National News Agency,,,23/12/2026,23/12/2026,1
-PES-7416102ca1,pessoa,Na Casa Civil,,,23/12/2026,23/12/2026,1
-PES-77e5fa9724,pessoa,Frei Gustavo Medela,,,23/12/2026,23/12/2026,1
+PES-7416102ca1,pessoa,Na Casa Civil,,,23/12/2026,23/12/2026,2
+PES-77e5fa9724,pessoa,Frei Gustavo Medela,,,23/12/2026,23/12/2026,2
 PES-8a5e6c38ef,pessoa,Aeroporto Santos Dumont,,,23/12/2026,23/12/2026,1
 PES-43d49fc8a4,pessoa,Clima Os,,,23/12/2026,23/12/2026,1
-PES-302edb0b50,pessoa,Mahmood Habibi,,,23/12/2026,23/12/2026,1
+PES-302edb0b50,pessoa,Mahmood Habibi,,,23/12/2026,23/12/2026,2
 PES-0cc37f9ab6,pessoa,Dirty Harry,,,23/12/2026,23/12/2026,1
 PES-36649bec8d,pessoa,Susie Arons,,,23/12/2026,23/12/2026,1
 PES-30283d29ac,pessoa,Did Anglo American,,,23/12/2026,23/12/2026,1
@@ -9848,3 +9848,19 @@ PES-1d13c359c4,pessoa,Nasce Rio,,,23/12/2026,23/12/2026,1
 PES-e346a625b0,pessoa,Nicolas Prattes,,,23/12/2026,23/12/2026,1
 PES-dde4cda8f1,pessoa,Pro Matre Paulista,,,23/12/2026,23/12/2026,1
 PES-83af0b74e3,pessoa,Pro Matre,,,23/12/2026,23/12/2026,1
+PES-dab08b7c11,pessoa,Assentamento Amparo,,,23/12/2026,23/12/2026,1
+PES-e4dffaecd4,pessoa,Brutus Race,,,23/12/2026,23/12/2026,1
+PES-a11a58f110,pessoa,José Vicente,,,23/12/2026,23/12/2026,1
+PES-4b3e047713,pessoa,Universidade Zumbi,,,23/12/2026,23/12/2026,1
+PES-6833b72ff2,pessoa,Advogado Willer Tomaz,,,23/12/2026,23/12/2026,1
+PES-71fd932bfc,pessoa,Natal Taxas,,,23/12/2026,23/12/2026,1
+PES-9d89a87376,pessoa,Cuba Governo,,,23/12/2026,23/12/2026,1
+PES-6140f0219f,pessoa,América Latina No,,,23/12/2026,23/12/2026,1
+PES-e7438aeb01,pessoa,Lalo Schifrin,,,23/12/2026,23/12/2026,1
+PES-26cd46cd43,pessoa,Ignacio Serricchio,,,23/12/2026,23/12/2026,1
+PES-261a64e26a,pessoa,President Min Aung Hlaing,,,23/12/2026,23/12/2026,1
+PES-591619bd1a,pessoa,Ukraine Christmas,,,23/12/2026,23/12/2026,1
+PES-77da1560f1,pessoa,Fragile Christmas,,,23/12/2026,23/12/2026,1
+PES-b75a8ddefc,pessoa,Ana Paula Lobato,,,23/12/2026,23/12/2026,1
+PES-2ff32f5265,pessoa,João Azevedo,,,23/12/2026,23/12/2026,1
+PES-3c404cdcc5,pessoa,Renato Casagrande,,,23/12/2026,23/12/2026,1
